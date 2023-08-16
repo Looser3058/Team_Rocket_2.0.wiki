@@ -14,5 +14,5 @@
 
 ## Nombre: Lautaro Palacio; Usuario: Pala797; Mail: Pala797@gmail.com
 
-## Nombre: ; Usuario: ; Mail: 
+## Nombre: Dante Emiliano Piva; Usuario: DantePiva; Mail: dantepivs@gmail.com
 	
