@@ -2,10 +2,10 @@
 
 ## Los participantes de la reunión fueron:
 * Audicio Claudio Nicolas
-*Lorena Soledad Agüero
-*Luciano Javier Arevalo
-*Rocío Magali Dutto
-*Dalila Macarena Palomeque
-*Lautaro Palacio
-*Dante Emiliano Piva
-*Luciana Ferace
+* Lorena Soledad Agüero
+* Luciano Javier Arevalo
+* Rocío Magali Dutto
+* Dalila Macarena Palomeque
+* Lautaro Palacio
+* Dante Emiliano Piva
+* Luciana Ferace
