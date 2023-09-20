@@ -1,5 +1,5 @@
+> 24/8 | Creación de ramas individuales. 
 
-24/8 | Creación de ramas individuales.
 26/8 | Presentación de ideas para el diseño y funcionalidad de la página web.
 27/8 | Definición del contenido de la página (marca, historia de la misma, imágenes de stock a usar)
 29/8 | Repaso de las rúbricas de aprobación.
