@@ -1,4 +1,5 @@
-## Nombre: Joel Santiago Becker; Usuario: Joelbecker2219; Mail: joelbecker2219@gmail.com
+## Nombre: Joel Santiago Becker; Usuario: Joelbecker2219; Mail: joelbecker2219@gmail.com (se cambio de comisión)
+
 
 ## Nombre: Audicio Claudio Nicolas; Usuario: NicolasAudicio; Mail: nicolasaudicio95@gmail.com
 
